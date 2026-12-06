@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+torch
+torchvision
+ultralytics
+opencv-python-headless
+pytest
+httpx
