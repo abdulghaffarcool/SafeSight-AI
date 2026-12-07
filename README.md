@@ -17,6 +17,16 @@ It uses a custom-trained YOLO26n model, a FastAPI backend, and a React + TypeScr
 - **REST API:** Provides image-analysis and annotated-image endpoints.
 - **CPU inference:** Runs locally without requiring a GPU or paid AI services.
 
+## Screenshots
+
+### Dashboard
+
+![SafeSight AI Dashboard](docs/screenshots/dashboard.png)
+
+### PPE Detection Results
+
+![SafeSight AI Detection Results](docs/screenshots/detection-results.png)
+
 ## Application Architecture
 
 ```mermaid
