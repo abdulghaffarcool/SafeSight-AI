@@ -264,3 +264,17 @@ Upload a construction-site image and select **Analyze** to view the detection re
 ## License
 
 This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+
+## Dataset Attribution
+
+This project uses selected images from the Ultralytics Construction-PPE dataset.
+
+**Attribution:** Ultralytics Construction-PPE Dataset, Ultralytics team, November 2026, licensed under CC BY 4.0.
+
+- Dataset: https://platform.ultralytics.com/ultralytics/datasets/construction-ppe
+- Documentation: https://docs.ultralytics.com/datasets/detect/construction-ppe
+- License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+
+Five unmodified sample images from the dataset's validation split are included for demonstration purposes and redistributed under CC BY 4.0.
+
+The trained model and detection outputs are separate project artifacts; their licensing and evaluation should not be assumed to be identical to the dataset's license.
